@@ -7,7 +7,7 @@ My notes and projects as I work through Krish Naik’s [Complete AI Engineering 
 | # | Module | Status | Notes |
 |---|--------|--------|-------|
 | 01 | [Programming and Software Engineering](01-programming-and-software-engineering/) | In progress | [Python](01-programming-and-software-engineering/python/) |
-| 02 | [AI/ML Foundations](02-ai-ml-foundations/) | In progress | [Supervised learning](02-ai-ml-foundations/machine-learning/) |
+| 02 | [AI/ML Foundations](02-ai-ml-foundations/) | In progress | [Supervised learning, parts 1 and 2](02-ai-ml-foundations/machine-learning/) |
 | 03 | Generative AI and Foundation Models | Not started | - |
 | 04 | LLM Application Engineering | Not started | - |
 | 05 | RAG Engineering | Not started | - |
