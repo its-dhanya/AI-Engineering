@@ -6,4 +6,4 @@
 
 Based on a lecture by Apoorva Singh at the Amazon Machine Learning Summer School, rewritten as study notes with added examples and diagrams.
 
-[Back to the main page](../README.md)
+[Back to module 02](../README.md)

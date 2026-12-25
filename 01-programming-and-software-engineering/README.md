@@ -17,4 +17,4 @@
 - [ ] Dev engineering: Git, Docker, Linux, cloud basics
 - [ ] Module project: a production-style AI backend
 
-[Back to the main page](../README.md)
+[Back to the roadmap](../README.md)
